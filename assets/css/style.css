@@ -1,0 +1,196 @@
+/* 🌸 ESTILO GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff8fb;
+  color: #444;
+  padding: 40px;
+}
+
+/* 🌸 CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(255, 182, 193, 0.2);
+}
+
+/* 🌸 TÍTULOS */
+h1 {
+  text-align: center;
+  color: #d36b8a;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+/* 🌸 LINKS E BOTÕES */
+a,
+button {
+  text-decoration: none;
+  display: inline-block;
+  background: #f7b6c2;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+a:hover,
+button:hover {
+  background: #e58aa3;
+}
+
+/* 🌸 TABELA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 16px;
+}
+
+th {
+  background: #fce4ec;
+  color: #c2185b;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #fff5f7;
+}
+
+tr:hover {
+  background: #fde2eb;
+}
+
+/* 🌸 FORMULÁRIOS */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+label {
+  font-weight: 500;
+  color: #b84e72;
+}
+
+input[type="text"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #f7b6c2;
+  border-radius: 10px;
+  background: #fffdfd;
+  transition: all 0.2s ease-in-out;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #e58aa3;
+  box-shadow: 0 0 5px rgba(229, 138, 163, 0.4);
+}
+
+/* 🌸 BOTÕES ESPECÍFICOS */
+.btn-add {
+  background: #e58aa3;
+  float: right;
+  margin-bottom: 20px;
+}
+
+.btn-edit {
+  background: #d36b8a;
+}
+
+.btn-delete {
+  background: #f48fb1;
+}
+
+.btn-edit:hover {
+  background: #bf5d77;
+}
+
+.btn-delete:hover {
+  background: #e5739a;
+}
+
+/* 🌸 RESPONSIVIDADE */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 25px;
+  }
+}
+/* 🌸 RESPONSIVIDADE */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 25px;
+  }
+}
+/* 🌸 RESPONSIVIDADE */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 25px;
+  }
+}
+/* 🌸 RODAPÉ FIXO NO FINAL DA PÁGINA */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  background: #fff8fb;
+  color: #6b7280;
+  font-size: 13px;
+  padding: 12px 0;
+  border-top: 1px solid #f3d0d7;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+}
